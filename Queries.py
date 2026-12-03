@@ -21,9 +21,20 @@ try:
         cursor.executemany(insert_query, values)
         connection.commit()'''
         
-        update_query="UPDATE employees SET LastName='Pawar' WHERE FirstName='Virat'"
+        '''update_query="UPDATE employees SET LastName='Pawar' WHERE FirstName='Virat'"
         cursor.execute(update_query)
-        connection.commit()
+        connection.commit()'''
+        
+        '''cursor.execute("SELECT * FROM departments")
+        myresult = cursor.fetchall()
+        for data in myresult:
+            print(data)'''
+        
+        query= "SELECT * FROM departments WHERE Location='Chennai'"
+        cursor.execute(query)
+        myresult = cursor.fetchall()
+        for data in myresult:
+            print(data)
     
 except Error as e:
     print(f"Error occured - {e}")
