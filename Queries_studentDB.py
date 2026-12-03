@@ -19,7 +19,9 @@ try:
         connection.commit()'''
         
         #update the student
-        
+        update_query="UPDATE students SET city='Kolhapur' WHERE student_name='Bala'"
+        cursor.execute(update_query)
+        connection.commit()
         
         
 except Error as e:
