@@ -8,6 +8,20 @@ try:
     if connection.is_connected():
         cursor=connection.cursor()
         
+        #insert into department
+        '''insert_query= "INSERT INTO department (dept_id, dept_name, hod) VALUES (9,'MCA', 'Dr Virat' )"
+        cursor.execute(insert_query)
+        connection.commit()'''
+        
+        #insert into student table
+        '''insert_query = "INSERT INTO students (student_ID,student_name,Gender,city,dept_ID,admission_year) VALUES (117,'Shantabai','Female','Badlapur',1,2025)"
+        cursor.execute(insert_query)
+        connection.commit()'''
+        
+        #update the student
+        
+        
+        
 except Error as e:
     print(f"Error occured - {e}")
     
