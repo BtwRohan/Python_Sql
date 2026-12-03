@@ -1,0 +1,20 @@
+{
+    "name": "Rohan",
+    "isTail": true,
+    "Hobbies": [
+        "studying",
+        "playing",
+        "Driving"
+    ],
+    "age": 20,
+    "Address": {
+        "RoomNO": 301,
+        "Building": "Saraswati College",
+        "Place": "Kharghar",
+        "City": "Mumbai"
+    },
+    "Friends": {
+        "Name": "Prachi",
+        "Age": 20
+    }
+}
