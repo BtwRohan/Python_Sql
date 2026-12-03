@@ -19,9 +19,22 @@ try:
         connection.commit()'''
         
         #update the student
-        update_query="UPDATE students SET city='Kolhapur' WHERE student_name='Bala'"
+        '''update_query="UPDATE students SET city='Kolhapur' WHERE student_name='Bala'"
         cursor.execute(update_query)
-        connection.commit()
+        connection.commit()'''
+        
+        #FetchAll
+        '''cursor.execute("SELECT * FROM department")
+        myresult = cursor.fetchall()
+        for data in myresult:
+            print(data)'''
+            
+        #Fetch by city
+        '''query= "SELECT * FROM students WHERE city='pune'"
+        cursor.execute(query)
+        myresult = cursor.fetchall()
+        for data in myresult:
+            print(data)'''
         
         
 except Error as e:
