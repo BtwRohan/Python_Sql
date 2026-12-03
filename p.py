@@ -10,9 +10,19 @@ try:
         '''insert_query= "INSERT INTO Employees (EmployeeID,FirstName, LastName, Email, Salary,Gender, DepartmentID) VALUES (11,'Virat', 'kolhi', 'Virat.Kolhi@gmail.com', 20000, 'M', 1 )"
         cursor.execute(insert_query)
         connection.commit()'''
-        insert_query= "INSERT INTO departments (DepartmentID,DepartmentName,Location) VALUES (%s,%s,%s)"
+        
+        '''insert_query= "INSERT INTO departments (DepartmentID,DepartmentName,Location) VALUES (%s,%s,%s)"
         values=("7","DS","Pune")
         cursor.execute(insert_query, values)
+        connection.commit()'''
+        
+        '''insert_query= "INSERT INTO departments (DepartmentID,DepartmentName,Location) VALUES (%s,%s,%s)"
+        values=[("8","AI","Kandivali"),("9","ML","Borivali"),("10","DL","Dharavi")]
+        cursor.executemany(insert_query, values)
+        connection.commit()'''
+        
+        update_query="UPDATE employees SET LastName='Pawar' WHERE FirstName='Virat'"
+        cursor.execute(update_query)
         connection.commit()
     
 except Error as e:
